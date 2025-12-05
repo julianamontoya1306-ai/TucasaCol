@@ -1,5 +1,5 @@
 import React from 'react';
-import { Home, Calculator, MessageSquareText, CheckCircle } from 'lucide-react';
+import { Calculator, MessageSquareText, CheckCircle } from 'lucide-react';
 import { AppSection } from '../types';
 
 interface HeroProps {
